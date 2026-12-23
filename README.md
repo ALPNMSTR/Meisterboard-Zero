@@ -19,7 +19,7 @@ The Waveshare Zero is a popular RP2040 based board to use as the central piece o
 * Dedicated onboard bootsel, reset and webconfig button.
 * Comes with a USB-A host daughter board, to be detached with wire cutters. 
 * Modular design makes it possible to also detach the main USB-C port.
-* Both USB-A and USB-C daughter boards can be either soldered to a PCB or connected via JST SH 2.0 wires. The mother board has corresponding connectors in place.
+* Both USB-A and USB-C daughter boards can be either soldered to a PCB or connected via JST SH 1.0mm wires. The mother board has corresponding connectors in place.
 
 <img width="400" height="400" alt="meisterboard-zero wired front" src="https://github.com/user-attachments/assets/0fd140d7-df9d-4137-9748-6dee1742daf3" />
 <img width="400" height="400" alt="meisterboard-zero wired back" src="https://github.com/user-attachments/assets/a2f08034-a147-41db-9140-348a086c8b32" />
@@ -57,10 +57,10 @@ Devices using it:
 
 ## How to use:
 1. When the assembled boards arrive, use a wire cutter to remove the USB-A piece.
-2. Solder all the pieces to your board and/or screw them in place and connect them with JST SH 2.0 connection wires if needed.
-3. Connect to a PC via USB-C. Hold bootsel switch and push the reset switch. The board should get mounted as a drive. Copy [the firmware](https://github.com/AlpenmeisterCustoms/GP2040-CE/releases/) to that drive to flash it.
+2. Solder all the pieces to your board and/or screw them in place and connect them with JST SH 1.0mm connection wires if needed.
+3. Connect to a PC via USB-C. Hold bootsel switch and push the reset switch. The board should get mounted as a drive. Copy `GP2040-CE_0.7.12_MeisterboardZero.uf2` from [this release](https://github.com/ALPNMSTR/GP2040-CE/releases/tag/v0.7.12-alpenmeister) to that drive to flash it.
 4. Please refer to the [GP2040-CE project](https://gp2040-ce.info/) for further software documentation.
 
 ## Disclaimer:
 
-Build and use at at your own risk. These files are provided as is. It is your own duty to make sure the boards work as intended. 
+Build and use at your own risk. These files are provided as is. It is your own duty to make sure the boards work as intended. 
