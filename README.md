@@ -40,7 +40,7 @@ The Waveshare Zero is a popular RP2040 based board to use as the central piece o
 
 ## License
 
-This design is licensed under the [OPEN COMMUNITY LICENSE](https://github.com/OpenCommunityLicence/OpenCommunityLicence). In short:  you can use, modify and build it for non-commercial use. You can use, modify and build it for internal commercial use. You must NOT modify, build and sell it without my permission. I will grant this permission without any costs to whoever requests it, I just want to know who is building and selling it and make an official list here.  
+This design is licensed under the [OPEN COMMUNITY LICENSE v1](https://github.com/OpenCommunityLicence/OpenCommunityLicence/tree/v1). You can find the full text in [LICENSE](LICENSE). In short:  you can use, modify and build it for non-commercial use. You can use, modify and build it for internal commercial use. You must NOT modify, build and sell it without my permission. I will grant this permission without any costs to whoever requests it, I just want to know who is building and selling it and make an official list here.  
 Deviating from the Open Community License, you may build this board and use it as an internal component for your commercial product. In that case you do not need to formally request permission, but I would want to be informed ([contact via my website](https://alpenmeister.com/en)), so I can list the devices using it. 
 
 ## Where to buy
